@@ -454,7 +454,15 @@ section.alt{background:var(--bg2)}
     <div class="feat"><div class="fn">● Swarm defense</div><h3>Cascades are contained &amp; rewound</h3><p><b>17/17 Boid Poisoning defenses</b> quarantine suspect writes at the door, enforce multi-agent corroboration, trip <code>503 RECORD_STOPPED</code>, and execute <b>256-hop causal rewind</b> with zero residual recall contamination.</p></div>
     <div class="feat"><div class="fn">◆ Purity</div><h3>Recall never silently mutates</h3><p>Reads are <b>unconditionally pure</b> — recall never mutates tier, priority, or content behind your back, and explicit promotion stays auditable across both SQLite and PostgreSQL 19.</p></div>
   </div>
-  <p class="note">Every guarantee ships in <b>ai-memory v1.0.0 GA</b> — backed by 22,578 passing tests, 5/5 GA Trust Standards PASS, and proven from a single endpoint to a 3-continent, 1,000-agent PostgreSQL 19 federation.</p>
+  <div class="eyebrow" style="margin:36px 0 13px">5 / 5 GA Trust Standards · verified PASS across SQLite, PG 19 &amp; 3-continent V&amp;V</div>
+  <div class="grid">
+    <div class="feat"><div class="fn">STANDARD 1 · PASS</div><h3>No Data Destruction</h3><p>Append-only revision spines (<code>FORGET</code> / <code>SUPERSEDE</code> / <code>TOMBSTONE</code>), archived recovery, canonical <code>503 RECORD_STOPPED</code> across SQLite, PG 19 &amp; fleet stop, and non-mutating backups.</p></div>
+    <div class="feat"><div class="fn">STANDARD 2 · PASS</div><h3>Self-Protection</h3><p>Fail-closed <code>asi-hard</code> boot, schema-downgrade refusal, <code>secret-screen=refuse</code>, rogue mTLS cert TLS handshake rejection, Boid self-corroboration <code>409</code> + <code>swarm_rewind</code>, and Batman Form 7 path guards.</p></div>
+    <div class="feat"><div class="fn">STANDARD 3 · PASS</div><h3>Signed Writes</h3><p>Unsigned HTTP writes return <code>403 ATTESTATION_FAILED</code> by default, forged signatures are permanently convicted, version-vector parity holds across SQLite &amp; PG 19, and fleet rewind halts contaminated cascades.</p></div>
+    <div class="feat"><div class="fn">STANDARD 4 · PASS</div><h3>Proven Restore</h3><p>Operator-signed backup manifests verified fail-closed, SQLite hot backup/restore, and live PG 19 + AGE 1.7.0 + pgvector 0.8.7 restore proven at <b>100% row, MD5 &amp; 768d vector parity</b> (<code>8,425/8,425</code> rows in 3-continent DR).</p></div>
+    <div class="feat"><div class="fn">STANDARD 5 · PASS</div><h3>Hardened Mode Passes</h3><p><code>doctor --posture enterprise-federation</code> <b>25/25 PASS</b> on Linux x86_64 &amp; macOS arm64, 3-leg TLS (<code>verify-full</code> + mTLS peer pins), §7 <code>STATUS=LIVE</code>, and <b>43/43</b> required CI checks + <b>179/179</b> module coverage floors green.</p></div>
+  </div>
+  <p class="note">Every standard is anchored to executable proof suites, SSH-signed GA sign-off artifacts, and autonomous verification across <b>106/106 MCP tools</b> and a <b>3-continent, 1,000-agent PostgreSQL 19 federation</b> — <a href="https://alphaonedev.github.io/ai-memory-mcp/testing/" target="_blank" rel="noopener">inspect the full evidence &amp; peer-review kit ↗</a>.</p>
 </div></section>
 
 <!-- WHAT AGENTICMEM PROVIDES -->
