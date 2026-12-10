@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>AgenticMem — Governable Agent Memory</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AgenticMem is the commercial support vehicle for ai-memory — certified, governable, health-monitored agent memory for organizations that cannot run it in an unmanaged store.">
+<meta name="description" content="AgenticMem LLC is the commercial support vehicle for ai-memory v1.0.0 GA — certified, governable, health-monitored agent memory for organizations that cannot run it in an unmanaged store.">
 <meta name="color-scheme" content="light dark">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -287,17 +287,20 @@ section.alt{background:var(--bg2)}
 
 <!-- HERO -->
 <div class="hero"><div class="wrap hero-in">
-  <div class="pill-top"><span class="d"></span> Commercial support for ai-memory · open core, Apache-2.0</div>
+  <div class="pill-top"><span class="d"></span> Commercial support for ai-memory v1.0.0 GA · open core, Apache-2.0 · AgenticMem LLC</div>
   <h1 class="hero-h">Governable agent memory <span class="a">for the work you can't run unmanaged.</span></h1>
-  <p class="hero-sub"><b>AgenticMem</b> is the commercial support vehicle for <b>ai-memory</b> — the open-source endpoint memory substrate for AI agents. It is for organizations that <b>cannot place agent memory in an unmanaged store</b>: certified configurations, policy-enforced deployments, continuous AI health monitoring and self-healing, and a <b>counterparty</b> that stands behind it.</p>
+  <p class="hero-sub"><b>AgenticMem LLC</b> is the commercial support vehicle for <b>ai-memory v1.0.0 GA</b> — the open-source, cryptographically attested cognitive memory substrate developed by <b>AlphaOne LLC</b> (common ownership). Built for organizations that <b>cannot place agent memory in an unmanaged store</b>: certified PostgreSQL 19 + AGE + pgvector configurations, policy-enforced deployments, continuous AI health monitoring and self-healing, and a <b>commercial counterparty</b> that stands behind it.</p>
   <div class="hero-cta">
-    <a class="btn primary" href="https://test.agenticmem.co/" target="_blank" rel="noopener">See the live acceptance campaign →</a>
+    <a class="btn primary" href="https://alphaonedev.github.io/ai-memory-mcp/" target="_blank" rel="noopener">Explore ai-memory v1.0.0 GA →</a>
+    <a class="btn ghost" href="https://test.agenticmem.co/" target="_blank" rel="noopener">Live acceptance campaign ↗</a>
     <a class="btn ghost" href="#engineering">How it's engineered</a>
   </div>
   <div class="proof">
-    <span>Certified data tier · <b>PostgreSQL + Apache AGE + pgvector</b></span>
-    <span>Encryption in transit · <b>three legs</b></span>
-    <span>Public telemetry · <b>a green cell is a measurement</b></span>
+    <span>v1.0.0 GA · <b>1.50M LoC Rust · 92.46% line coverage</b> (179/179 module floors)</span>
+    <span>Verified · <b>22,578 passing tests · 43 fail-closed CI gates</b></span>
+    <span>Certified tier · <b>PostgreSQL 19 + Apache AGE + pgvector (§7 STATUS=LIVE)</b></span>
+    <span>Cloud V&amp;V · <b>3-continent, 1,000-agent fleet (&lt;3.3s convergence, 0 errors)</b></span>
+    <span>Security · <b>17/17 Boid poisoning defenses · 3-leg TLS · 0 open alerts</b></span>
     <span>Open core · <b>Apache-2.0</b></span>
   </div>
 </div></div>
@@ -316,12 +319,12 @@ section.alt{background:var(--bg2)}
   </div>
 
   <div class="grid" style="margin-top:28px">
-    <div class="feat"><div class="fn">01 · CERTIFIED DATA TIER</div><h3>PostgreSQL + AGE + pgvector</h3><p>The certified enterprise-federation tier is a defined, machine-verified data stack — <b>PostgreSQL with Apache AGE and pgvector</b> — not a "bring your own database" gamble.</p></div>
-    <div class="feat"><div class="fn">02 · CONFIDENTIALITY</div><h3>Encrypted in transit, three legs</h3><p>Client↔node, node↔node, and node↔data-tier are each <b>encrypted in transit</b>. Encryption in transit is always on; posture-gated controls layer on top.</p></div>
-    <div class="feat"><div class="fn">03 · SEPARATION OF POWERS</div><h3>Admission, not assertion</h3><p>The agent that writes code never reviews or merges it, and a change is admitted only after an <b>adversarial, separation-of-powers review</b> — self-approval is made structurally impossible.</p></div>
-    <div class="feat"><div class="fn">04 · RED-TEAM</div><h3>Attacked before it ships</h3><p>Forgery, denial-bypass, cross-tenant reads, and memory poisoning are <b>actively attacked</b> as release gates — the failure modes are convicted in the lab, not discovered in production.</p></div>
-    <div class="feat"><div class="fn">05 · KILL-AND-RECOVER</div><h3>Kill it, prove it recovers</h3><p>Nodes are killed mid-flight and the substrate must <b>recover in place with no lost or corrupted data</b>. Recoverability is proven under fault, never assumed.</p></div>
-    <div class="feat"><div class="fn">06 · PUBLIC TELEMETRY</div><h3>Measured in the open</h3><p>The acceptance campaign runs continuously and <b>publishes its results live</b>. Every cell is a real measurement against the shipping code — anyone can watch it turn green.</p></div>
+    <div class="feat"><div class="fn">01 · CERTIFIED DATA TIER (§7 LIVE)</div><h3>PostgreSQL 19 + AGE + pgvector</h3><p>The certified enterprise-federation tier is a defined, machine-verified data stack — <b>PostgreSQL 19.0 with Apache AGE 1.7.0 and pgvector 0.8.7</b> (schema <b>v109</b>), §7 Enterprise-Federation Certification <b>STATUS=LIVE</b> (25/25 posture checks, 15/15 mutation-proven removal controls).</p></div>
+    <div class="feat"><div class="fn">02 · DEFAULTS STOP LYING</div><h3>Encrypted in transit, three legs</h3><p>In <b>v1.0.0 GA</b>, plaintext <code>http://</code> listeners and peers are <b>refused unconditionally everywhere</b> (loopback included). Client↔node (HTTPS), node↔node (mTLS + peer allowlists), and node↔data-tier (TLS <code>verify-full</code>) are always on, backed by Ed25519 write attestation and operator-signed backups.</p></div>
+    <div class="feat"><div class="fn">03 · SWARM SELF-DEFENSE</div><h3>17/17 Boid Poisoning defenses</h3><p>Quarantine-at-the-door, corroboration gates, <code>503 RECORD_STOPPED</code> circuit breakers, and <b>256-hop causal rewind</b> ship in v1.0.0 — passing <b>18/18</b> 500- and 1,000-agent synthetic monoculture cascade benchmarks with <b>0</b> post-rewind contaminated recall hits.</p></div>
+    <div class="feat"><div class="fn">04 · SEPARATION OF POWERS &amp; SUPPLY CHAIN</div><h3>43 fail-closed CI &amp; security gates</h3><p>Adversarial review, red-team conviction of forgery/denial-bypass/cross-tenant reads, <b>0 open</b> CodeQL &amp; secret-scanning alerts, SSH-signed commits &amp; release tags, SHA-256 checksums, <b>CycloneDX SBOM</b>, and <b>Sigstore OIDC</b> build provenance on every artifact.</p></div>
+    <div class="feat"><div class="fn">05 · 3-CONTINENT CLOUD V&amp;V &amp; DR</div><h3>1,000 agents · 3 continents · 0 errors</h3><p>Live 15-node / 9-peer cloud fleet across <b>nyc1 · ams3 · sgp1</b>: <b>68/68 PASS</b>, <b>1,000 concurrent NHIs (216 ops/s)</b>, <b>&lt;3.3s</b> cross-continent convergence, <b>7,855/7,855</b> attested &amp; 768d-embedded corpus, bit-identical PG 19 DR recovery (<b>8,425/8,425</b> rows) — 100% reproducible.</p></div>
+    <div class="feat"><div class="fn">06 · VERIFIED COVERAGE &amp; TELEMETRY</div><h3>92.46% coverage · 22,578 tests</h3><p><b>1.50M lines of Rust</b> verified across <b>22,578 passing tests</b> (SQLite + live PG/AGE/pgvector + iOS/Android) with <b>179/179</b> enforced per-module coverage floors, <b>5/5 GA Trust Standards PASS</b>, and live public acceptance telemetry.</p></div>
   </div>
 
   <div class="eyebrow" style="margin:34px 0 13px">Encrypted in transit · three legs</div>
@@ -332,11 +335,23 @@ section.alt{background:var(--bg2)}
   </div>
 
   <div class="evi">
+    <a href="https://alphaonedev.github.io/ai-memory-mcp/testing/" target="_blank" rel="noopener">
+      <div class="lb">v1.0.0 GA · 100% reproducible</div>
+      <h4>Test results &amp; 3-continent peer-review kit</h4>
+      <p>Full 5/5 GA Trust Standards evidence, 92.46% coverage across 22,578 tests, §7 STATUS=LIVE certification, and the 0-to-60 harness to reproduce the 3-continent 1,000-agent DigitalOcean V&amp;V.</p>
+      <div class="go">alphaonedev.github.io/ai-memory-mcp/testing/ ↗</div>
+    </a>
     <a href="https://test.agenticmem.co/" target="_blank" rel="noopener">
       <div class="lb">Live · continuously running</div>
       <h4>The acceptance campaign</h4>
       <p>The public verification board — separation-of-powers admission, red-team, kill-and-recover, and data-tier certification, measured against the shipping code in real time.</p>
       <div class="go">test.agenticmem.co ↗</div>
+    </a>
+    <a href="https://alphaonedev.github.io/ai-memory-mcp/compliance/nsa-csi-mcp.html" target="_blank" rel="noopener">
+      <div class="lb">Security posture · self-assessed</div>
+      <h4>NSA CSI MCP security mapping</h4>
+      <p>Self-assessment against the NSA Cybersecurity Information guidance on MCP security: 9/10 concerns structurally addressed (plus posture-conditional access control) and 7/7 recommendations — not independently audited.</p>
+      <div class="go">NSA CSI MCP mapping ↗</div>
     </a>
     <a href="https://alphaonedev.github.io/ai-memory-mcp/engineering/how-ai-memory-is-built.html" target="_blank" rel="noopener">
       <div class="lb">Methodology · read the how</div>
@@ -430,14 +445,16 @@ section.alt{background:var(--bg2)}
     </div>
   </div>
 
-  <div class="eyebrow" style="margin:36px 0 13px">The v1 guarantees</div>
+  <div class="eyebrow" style="margin:36px 0 13px">The v1.0.0 GA guarantees — &ldquo;defaults stop lying&rdquo;</div>
   <div class="grid">
     <div class="feat"><div class="fn">◆ Data integrity</div><h3>Deletes stay forgotten</h3><p>A delete destroys the record's own key and replicates the <b>erasure itself</b> — no lagging node can resurrect it. Forgotten stays forgotten, fleet-wide.</p></div>
-    <div class="feat"><div class="fn">● Security</div><h3>Forgery is convicted</h3><p>A bad signature is permanently marked <b>forged</b>, never filed as merely "unsigned," and the event history is a tamper-evident chain anyone can verify — breaks and truncation are caught.</p></div>
-    <div class="feat"><div class="fn">● Security</div><h3>Denial stays denial</h3><p>Every permission check fails <b>closed</b> on an outage, an unreadable rule refuses rather than waving traffic through, and an operator's Deny is terminal — no token overrides it.</p></div>
-    <div class="feat"><div class="fn">■ Reliability · ◆ Integrity</div><h3>"Accepted" means replicated</h3><p>A write that can't reach its required copies says so <b>loudly at the source</b>, with the record to reconcile; every failed hand-off lands in a durable queue drained until it succeeds — no silent divergence.</p></div>
+    <div class="feat"><div class="fn">● Security</div><h3>Forgery is convicted</h3><p>Unsigned HTTP writes return <b>403 ATTESTATION_FAILED</b> by default, bad signatures are permanently marked <b>forged</b>, and the event history is a tamper-evident Ed25519 chain anyone can verify.</p></div>
+    <div class="feat"><div class="fn">● Security</div><h3>Denial stays denial</h3><p>Every permission check fails <b>closed</b> on an outage, unknown config keys refuse boot (<code>exit 78</code>), plaintext <code>http://</code> is refused everywhere, and an operator's Deny is terminal.</p></div>
+    <div class="feat"><div class="fn">■ Reliability · ◆ Integrity</div><h3>&ldquo;Accepted&rdquo; means replicated</h3><p>A write that can't reach its required copies says so <b>loudly at the source</b>; failed hand-offs land in a durable queue drained until they succeed, and restores verify <b>operator-signed manifests</b>.</p></div>
+    <div class="feat"><div class="fn">● Swarm defense</div><h3>Cascades are contained &amp; rewound</h3><p><b>17/17 Boid Poisoning defenses</b> quarantine suspect writes at the door, enforce multi-agent corroboration, trip <code>503 RECORD_STOPPED</code>, and execute <b>256-hop causal rewind</b> with zero residual recall contamination.</p></div>
+    <div class="feat"><div class="fn">◆ Purity</div><h3>Recall never silently mutates</h3><p>Reads are <b>unconditionally pure</b> — recall never mutates tier, priority, or content behind your back, and explicit promotion stays auditable across both SQLite and PostgreSQL 19.</p></div>
   </div>
-  <p class="note">Every guarantee is backed by shipping code and tracked, fixed issues — proven from a single agent to a cluster, swarm, or hive, on both the SQLite and PostgreSQL backends alike.</p>
+  <p class="note">Every guarantee ships in <b>ai-memory v1.0.0 GA</b> — backed by 22,578 passing tests, 5/5 GA Trust Standards PASS, and proven from a single endpoint to a 3-continent, 1,000-agent PostgreSQL 19 federation.</p>
 </div></section>
 
 <!-- WHAT AGENTICMEM PROVIDES -->
@@ -448,19 +465,19 @@ section.alt{background:var(--bg2)}
     <p>ai-memory is and remains open source under <b>Apache-2.0</b> — self-hostable, transparent, the emerging standard. AgenticMem is the commercial support vehicle for organizations that will stake mission-critical work on it: the trust, scale, governance, and counterparty an enterprise can't run without — <b>never a crippled core.</b></p>
   </div>
   <div class="two">
-    <div class="col"><div class="lbl">Open source · Apache-2.0</div><h3>ai-memory</h3><ul>
-      <li>A genuine <b>public substrate</b> for AI agent memory</li>
-      <li>Self-hostable and transparent — the emerging <b>standard</b></li>
-      <li>Free, building the adoption flywheel</li>
-      <li>Every guarantee visible in the open-source code</li>
+    <div class="col"><div class="lbl">Open source · Apache-2.0 · AlphaOne LLC</div><h3>ai-memory v1.0.0 GA</h3><ul>
+      <li><b>1.50M LoC Rust</b> single-binary substrate — SQLite embedded to native <b>PostgreSQL 19 + AGE + pgvector</b></li>
+      <li><b>7 core MCP tools</b> (expandable to <b>106</b>), Python &amp; TypeScript SDKs, OpenAI/Anthropic shims, and iOS/Android FFI</li>
+      <li>Ships on <b>Cargo, Homebrew, GHCR/Docker, COPR/deb/rpm, PyPI &amp; npm</b> with SHA-256, CycloneDX SBOM &amp; Sigstore OIDC provenance</li>
+      <li><b>92.46% line coverage</b> (179/179 module floors), <b>22,578 tests</b>, <b>17/17 Boid defenses</b>, and <b>5/5 GA Trust Standards PASS</b> — free forever under Apache-2.0</li>
     </ul></div>
-    <div class="col tealed"><div class="lbl">Commercial · AgenticMem</div><h3>AgenticMem support</h3><ul>
-      <li><b>Commercial support</b> — a counterparty that stands behind the deployment</li>
-      <li><b>Certified configurations</b> — the PostgreSQL + AGE + pgvector data tier, verified, not improvised</li>
-      <li><b>Governable, policy-enforced deployments</b> — operator rules agents can never bypass</li>
-      <li><b>Data-local where required</b> — run it inside your own boundary; air-gap and sovereign capable</li>
-      <li><b>Explicit federation</b> — default-deny peers, scoped to exactly what they may send or pull</li>
-      <li><b>AI health monitoring + self-healing</b> — detect → diagnose → remediate → verify, fail-closed</li>
+    <div class="col tealed"><div class="lbl">Commercial · AgenticMem LLC</div><h3>AgenticMem commercial support</h3><ul>
+      <li><b>Commercial support &amp; counterparty</b> — AgenticMem LLC stands behind regulated enterprise deployments</li>
+      <li><b>Certified configurations</b> — the §7 <code>STATUS=LIVE</code> PostgreSQL 19 + AGE + pgvector enterprise-federation stack, verified, not improvised</li>
+      <li><b>Governable, policy-enforced deployments</b> — operator rules, zero-touch CA PKI, and 31 pinned <code>asi-hard</code> controls agents can never bypass</li>
+      <li><b>Data-local &amp; sovereign capable</b> — run inside your own boundary or air-gapped enclave (NSA CSI MCP-aligned architecture; self-assessed)</li>
+      <li><b>Explicit cross-continent federation &amp; DR</b> — default-deny peers, scoped namespaces, and verified bit-identical disaster recovery</li>
+      <li><b>AI health monitoring + self-healing</b> — human console + TLS monitoring API (detect → diagnose → remediate → verify, fail-closed)</li>
     </ul></div>
   </div>
   <div class="pillars" style="margin-top:16px">
@@ -476,12 +493,13 @@ section.alt{background:var(--bg2)}
 <section><div class="wrap reveal">
   <div class="company">
     <div class="eyebrow" style="color:var(--accent)">The company</div>
-    <h2 style="margin-top:12px"><span class="a">AgenticMem</span></h2>
-    <p>The trusted memory layer for the agentic enterprise — commercially supported ai-memory, for the organizations that will stake mission-critical work on it.</p>
+    <h2 style="margin-top:12px"><span class="a">AgenticMem LLC</span></h2>
+    <p>The commercial support vehicle for <b>ai-memory v1.0.0 GA</b> — delivering certified deployments, governance, AI health monitoring, and a commercial counterparty for organizations staking mission-critical work on agent memory. AgenticMem LLC and AlphaOne LLC (creator of open-source ai-memory) are separate legal entities under the same common ownership.</p>
     <div class="row">
-      <span>Commercial support for <b>ai-memory</b></span>
-      <span>Certified tier · <b>PostgreSQL + AGE + pgvector</b></span>
-      <span><b>www.agenticmem.co</b></span>
+      <span>Commercial entity · <b>AgenticMem LLC</b></span>
+      <span>Open-source creator · <b>AlphaOne LLC (Apache-2.0)</b></span>
+      <span>Certified tier · <b>PostgreSQL 19 + AGE + pgvector</b></span>
+      <span><b>agenticmem.co</b></span>
     </div>
   </div>
 </div></section>
@@ -494,13 +512,16 @@ section.alt{background:var(--bg2)}
     <p>Every claim on this page is backed by a public artifact — the running campaign, the code, and the methodology.</p>
   </div>
   <div class="res">
+    <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/v1.0.0/release-notes.html" target="_blank" rel="noopener"><span class="rl">v1.0.0 GA</span><span class="rt"><b>Release notes &amp; install guide</b> — Cargo, Homebrew, Docker, PyPI, npm, deb/rpm</span><span class="arw">↗</span></a>
+    <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/testing/" target="_blank" rel="noopener"><span class="rl">Peer-review kit</span><span class="rt"><b>Test results &amp; 3-continent V&amp;V</b> — 92.46% coverage, 22,578 tests, 1,000-agent cloud proof</span><span class="arw">↗</span></a>
+    <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/compliance/nsa-csi-mcp.html" target="_blank" rel="noopener"><span class="rl">NSA CSI MCP</span><span class="rt"><b>MCP security mapping</b> — 9/10 concerns + posture-conditional access control, 7/7 recommendations (self-assessed)</span><span class="arw">↗</span></a>
     <a class="rlink" href="/engineering-scheme"><span class="rl">Engineering scheme</span><span class="rt"><b>One scheme for ai-memory and AgenticMem</b> — planning, CI, review, testing, decisions</span><span class="arw">→</span></a>
     <a class="rlink" href="https://test.agenticmem.co/" target="_blank" rel="noopener"><span class="rl">Live campaign</span><span class="rt"><b>Acceptance campaign</b> — measured live</span><span class="arw">↗</span></a>
     <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/engineering/how-ai-memory-is-built.html" target="_blank" rel="noopener"><span class="rl">Methodology</span><span class="rt"><b>How ai-memory is built</b></span><span class="arw">↗</span></a>
     <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/" target="_blank" rel="noopener"><span class="rl">Open source</span><span class="rt"><b>ai-memory</b> — project site</span><span class="arw">↗</span></a>
     <a class="rlink" href="https://github.com/alphaonedev/ai-memory-mcp" target="_blank" rel="noopener"><span class="rl">GitHub</span><span class="rt"><b>alphaonedev/ai-memory-mcp</b></span><span class="arw">↗</span></a>
     <a class="rlink" href="https://founder.agenticmem.co" target="_blank" rel="noopener"><span class="rl">Founder</span><span class="rt"><b>Meet the founder</b></span><span class="arw">↗</span></a>
-    <a class="rlink" href="https://www.agenticmem.co" target="_blank" rel="noopener"><span class="rl">Company</span><span class="rt"><b>AgenticMem</b> — www.agenticmem.co</span><span class="arw">↗</span></a>
+    <a class="rlink" href="https://www.agenticmem.co" target="_blank" rel="noopener"><span class="rl">Company</span><span class="rt"><b>AgenticMem LLC</b> — agenticmem.co</span><span class="arw">↗</span></a>
   </div>
 </div></section>
 
@@ -513,8 +534,8 @@ section.alt{background:var(--bg2)}
   </div>
 </div></div>
 <div class="footbar wrap">
-  <span>ai-memory™ · endpoint memory for AI agents · Apache-2.0 · <a href="https://github.com/alphaonedev/ai-memory-mcp" target="_blank" rel="noopener">github.com/alphaonedev/ai-memory-mcp</a></span>
-  <span>AgenticMem™ · commercial support · <a href="https://www.agenticmem.co" target="_blank" rel="noopener">agenticmem.co</a> · © 2026 AlphaOne LLC</span>
+  <span>ai-memory™ v1.0.0 GA · Apache-2.0 by AlphaOne LLC · <a href="https://github.com/alphaonedev/ai-memory-mcp" target="_blank" rel="noopener">github.com/alphaonedev/ai-memory-mcp</a></span>
+  <span>AgenticMem™ · commercial support by AgenticMem LLC · <a href="https://agenticmem.co" target="_blank" rel="noopener">agenticmem.co</a> · © 2026 AgenticMem LLC &amp; AlphaOne LLC</span>
 </div>
 
 <!-- LEGAL & DISCLOSURES (public) -->
@@ -522,34 +543,34 @@ section.alt{background:var(--bg2)}
   <div class="lh">Legal &amp; Disclosures</div>
   <div class="legal-grid">
     <div class="legal-col">
-      <h5>Trademarks</h5>
-      <p>ai-memory™ and AgenticMem™ are trademarks of AlphaOne LLC, with applications filed with the United States Patent and Trademark Office (USPTO); registration is pending and has not been granted. All other names, logos, and brands — including PostgreSQL®, Apache® and Apache AGE™, pgvector, DigitalOcean®, AWS®, Google Cloud™, Microsoft Azure®, Kubernetes®, OpenShift®, Docker®, HelixDB, OpenRouter, and the Model Context Protocol (MCP) — are the property of their respective owners and are used for identification only. Their use does not imply affiliation with, sponsorship by, or endorsement by their owners.</p>
+      <h5>Entities, Ownership &amp; Marks</h5>
+      <p><b>AgenticMem LLC</b> operates this site and commercial support offerings for <b>ai-memory</b>. <b>AlphaOne LLC</b> develops and maintains the open-source ai-memory substrate under Apache-2.0. AgenticMem LLC and AlphaOne LLC are separate legal entities owned by the same common owner. All third-party names, logos, and brands — including PostgreSQL®, Apache® and Apache AGE™, pgvector, DigitalOcean®, AWS®, Google Cloud™, Microsoft Azure®, Kubernetes®, OpenShift®, Docker®, and the Model Context Protocol (MCP) — are the property of their respective owners and are used for identification only. Their use does not imply affiliation with, sponsorship by, or endorsement by their owners.</p>
     </div>
     <div class="legal-col">
       <h5>Open-Source Core &amp; License</h5>
-      <p>© 2026 AlphaOne LLC. The ai-memory substrate is open source under the Apache License, Version 2.0, and is provided "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, express or implied, including without limitation any warranty of merchantability, fitness for a particular purpose, title, or non-infringement, to the fullest extent permitted by law. The governing terms are the LICENSE and NOTICE files in the repository at github.com/alphaonedev/ai-memory-mcp. AgenticMem commercial capabilities — including the AI Health Monitoring &amp; Self-Healing framework — are separate commercial offerings and are not part of, or provided under, the open-source Apache-2.0 license.</p>
+      <p>© 2026 AlphaOne LLC. The ai-memory v1.0.0 GA substrate is open source under the Apache License, Version 2.0 (Sections 7–9 apply), and is provided "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, express or implied, including without limitation any warranty of merchantability, fitness for a particular purpose, title, or non-infringement, to the fullest extent permitted by law. The governing terms are the LICENSE and NOTICE files at github.com/alphaonedev/ai-memory-mcp. AgenticMem LLC commercial capabilities — including the AI Health Monitoring &amp; Self-Healing framework and commercial support engagements — are separate commercial offerings and are not provided under the open-source Apache-2.0 license.</p>
     </div>
     <div class="legal-col">
       <h5>Forward-Looking Statements</h5>
-      <p>This material contains forward-looking statements about future products, features, roadmaps, release timing, and the AgenticMem commercial offering. These are estimates based on current expectations, are subject to risks, uncertainties, and change without notice, and are not commitments, promises, or guarantees of delivery. Do not rely on them in making any decision.</p>
+      <p>This material contains forward-looking statements about future products, features, roadmaps, and the AgenticMem LLC commercial offering. These are estimates based on current expectations, are subject to risks, uncertainties, and change without notice, and are not commitments, promises, or guarantees of delivery. Do not rely on them in making any decision.</p>
     </div>
     <div class="legal-col">
       <h5>No Offer · No Securities Solicitation</h5>
-      <p>This material is provided for general informational purposes only. It is not an offer to sell, or a solicitation of an offer to buy, any product, service, or security, and it is not investment, legal, tax, accounting, or financial advice. Any commercial offering, pricing, terms, availability, and scope are preliminary, may change, and would be governed solely by definitive written agreements.</p>
+      <p>This material is provided for general informational purposes only. It is not an offer to sell, or a solicitation of an offer to buy, any product, service, or security, and it is not investment, legal, tax, accounting, or financial advice. Any commercial offering, pricing, terms, availability, and scope are preliminary, may change, and would be governed solely by definitive written agreements with AgenticMem LLC.</p>
     </div>
     <div class="legal-col">
       <h5>No Warranty · Performance &amp; Security</h5>
-      <p>Reference sizing, capacity, and performance figures are indicative planning estimates only, not guarantees; actual results depend on workload, configuration, hardware, and network. No security control is impenetrable. Security features are effective only when correctly deployed and configured, and AlphaOne LLC does not warrant that the software or any deployment is free of vulnerabilities or immune to compromise, loss, or misuse.</p>
+      <p>Published benchmark, coverage, and V&amp;V figures reflect measured results under their documented test configurations, not guarantees for arbitrary environments; actual results depend on workload, configuration, hardware, and network. No security control is impenetrable. Security features are effective only when correctly deployed and configured, and neither AgenticMem LLC nor AlphaOne LLC warrants that the software or any deployment is free of vulnerabilities or immune to compromise, loss, or misuse.</p>
     </div>
     <div class="legal-col">
-      <h5>No Endorsement · References</h5>
-      <p>References to standards, agencies, enterprises, or governments — including any reference to NSA hardening guidance, or to Fortune 500, federal, state, county, or municipal use — describe design goals, engineering standards, or an intended assurance bar. They are not, and must not be construed as, certification, accreditation, authorization, endorsement, affiliation, or an existing customer relationship, unless separately stated in a signed writing and independently verifiable.</p>
+      <h5>No Endorsement · Self-Assessment</h5>
+      <p>References to standards, agencies, enterprises, or governments — including the self-assessed NSA CSI MCP security mapping and §7 Enterprise-Federation certification — describe internal engineering verification and self-assessment against published criteria, not independent third-party audit, certification, accreditation, authorization, endorsement, affiliation, or an existing customer relationship, unless separately stated in a signed writing and independently verifiable.</p>
     </div>
   </div>
   <div class="legal-foot">
-    <span><b>AgenticMem LLC</b> · commercial support for ai-memory · agenticmem.co</span>
-    <span>ai-memory™ core (Apache-2.0) · AgenticMem™ commercial capabilities</span>
-    <span>© 2026 AlphaOne LLC · all rights reserved</span>
+    <span><b>AgenticMem LLC</b> · commercial support for ai-memory v1.0.0 GA · agenticmem.co</span>
+    <span>ai-memory core (Apache-2.0, AlphaOne LLC) · common ownership</span>
+    <span>© 2026 AgenticMem LLC &amp; AlphaOne LLC · all rights reserved</span>
   </div>
 </div></footer>
 

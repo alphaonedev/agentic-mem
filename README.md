@@ -1,8 +1,8 @@
 # agenticmem.co
 
-Public site for **AgenticMem** (AlphaOne LLC).
+Public site for **AgenticMem LLC** — commercial support for **ai-memory v1.0.0 GA** (developed by AlphaOne LLC under Apache-2.0; both entities share common ownership).
 
-Static HTML. Deployed to Cloudflare Pages (`agentic-mem`) on `www.agenticmem.co`.
+Static HTML. Deployed to Cloudflare Pages (`agentic-mem`) on `https://agenticmem.co` and `https://www.agenticmem.co`.
 
 ## Local preview
 
