@@ -276,6 +276,7 @@ section.alt{background:var(--bg2)}
   </div>
   <nav class="nav-links" aria-label="Primary">
     <a href="#engineering">Engineering</a>
+    <a href="#benchmarks">Benchmarks</a>
     <a href="/engineering-scheme">Engineering scheme</a>
     <a href="#health">Health &amp; self-healing</a>
     <a href="#problem">What it solves</a>
@@ -298,10 +299,12 @@ section.alt{background:var(--bg2)}
   <div class="proof">
     <span>v1.0.0 GA · <b>1.50M LoC Rust · 92.46% line coverage</b> (179/179 module floors)</span>
     <span>Verified · <b>22,578 passing tests · 43 fail-closed CI gates</b></span>
-    <span>Certified tier · <b>PostgreSQL 19 + Apache AGE + pgvector (§7 STATUS=LIVE)</b></span>
+    <span>DolphinBench (v1.0.1 main) · <b>78.00% (468/600) on gpt-5.6-luna · $0 memory-layer LLM cost</b></span>
+    <span>LongMemEval-S · <b>96.4% R@5 (482/500, $0 local keyword tier)</b></span>
+    <span>Certified tier · <b>PostgreSQL 19 + Apache AGE + pgvector (17.27 ms P95 10K recall · §7 LIVE)</b></span>
     <span>Cloud V&amp;V · <b>3-continent, 1,000-agent fleet (&lt;3.3s convergence, 0 errors)</b></span>
-    <span>Security · <b>17/17 Boid poisoning defenses · 3-leg TLS · 0 open alerts</b></span>
-    <span>Open core · <b>Apache-2.0</b></span>
+    <span>Security · <b>32/32 asi-hard knobs · 17/17 Boid defenses · 3-leg TLS · 0 open alerts</b></span>
+    <span>Open core · <b>Apache-2.0 · 14 LLM/embedding backends</b></span>
   </div>
 </div></div>
 
@@ -359,7 +362,38 @@ section.alt{background:var(--bg2)}
       <p>The full engineering system: a written Rust standard cited by rule number, code-graph ground truth, adversarial review, verify-at-tip, and live AI-agent testing on real infrastructure.</p>
       <div class="go">Engineering methodology ↗</div>
     </a>
+    <a href="https://alphaonedev.github.io/ai-memory-mcp/benchmarks.html" target="_blank" rel="noopener">
+      <div class="lb">Peer-reviewable · bare-metal + DolphinBench</div>
+      <h4>Reproducible benchmark suite</h4>
+      <p>Full v1.0.0 GA vs v1.0.1 Patch 1 bare-metal Linux &amp; Apple Silicon results, 78.00% (468/600) official DolphinBench, 96.4% LongMemEval-S, 17.27 ms PG 19.0 10K recall P95, and Batman Mode overhead.</p>
+      <div class="go">alphaonedev.github.io/ai-memory-mcp/benchmarks.html ↗</div>
+    </a>
+    <a href="https://alphaonedev.github.io/ai-memory-mcp/performance-tuning.html" target="_blank" rel="noopener">
+      <div class="lb">Operator guide · zero-drift</div>
+      <h4>Performance tuning guide</h4>
+      <p>Measured PostgreSQL 19.0 GIN pending-list tuning (8.9× speedup), SQLite sizing, offline local embedding caching, recall token-budget sizing, and Batman Mode signing throughput.</p>
+      <div class="go">alphaonedev.github.io/ai-memory-mcp/performance-tuning.html ↗</div>
+    </a>
   </div>
+</div></section>
+
+<!-- VERIFIED BENCHMARKS & REPRODUCIBLE PERFORMANCE -->
+<section id="benchmarks"><div class="wrap reveal">
+  <div class="sec-h">
+    <div class="eyebrow">Measured · 100% reproducible for peer review</div>
+    <h2>Verified recall accuracy &amp; <span class="a">bare-metal performance.</span></h2>
+    <p>Every figure below comes from executed, commit-pinned bare-metal runs on open-source <b>ai-memory</b> — no synthetic cherry-picking, no hidden cloud LLM distillation bills, and full disclosure of test configuration, judge model, and failure trade-offs. <b>v1.0.0 GA</b> is the current released version; <b>v1.0.1 Patch 1</b> improvements are measured on <code>main</code> during live dogfood soak ahead of its scheduled release cut.</p>
+  </div>
+
+  <div class="grid">
+    <div class="feat"><div class="fn">DOLPHINBENCH · OFFICIAL 600 TASKS (v1.0.1 MAIN)</div><h3>78.00% (468 / 600) · $0 memory LLM</h3><p>Measured apples-to-apples on <code>openai/gpt-5.6-luna</code> across all 3 personas (<b>Morgan 84.50%</b>, <b>Alex 76.50%</b>, <b>Riley 73.00%</b> · 13,539 sessions) using local offline <code>all-MiniLM-L6-v2</code> embeddings (<b>$0.00</b> memory-layer LLM cost; <b>$14.65</b> total agent spend; official <code>openai/gpt-5.6-sol</code> judge via OpenRouter).</p></div>
+    <div class="feat"><div class="fn">LONGMEMEVAL-S · ICLR 2025 ($0 LOCAL)</div><h3>96.4% Recall@5 (482 / 500)</h3><p>Binary-faithful keyword tier with <b>zero external LLM required</b> — reproducible offline from the single Rust binary with pipe-delimited compact TOON output (<code>toon_compact</code>) and explicit <code>budget_tokens</code> caps.</p></div>
+    <div class="feat"><div class="fn">POSTGRESQL 19.0 · 10K MEMORIES (v1.0.1 MAIN)</div><h3>17.27 ms P95 recall · 100% R@5</h3><p>Down from <code>153.41 ms</code> in v1.0.0 GA to <code>67.58 ms</code> on stock PG defaults and <b>17.27 ms P95</b> (<code>11.67 ms</code> P50, <b>8.9× faster</b>) after <code>gin_clean_pending_list</code> + <code>VACUUM ANALYZE</code>, at a flat <b>68.66 MiB</b> daemon RSS on Linux x86_64.</p></div>
+    <div class="feat"><div class="fn">SQLITE EMBEDDED · 1K / 10K MEMORIES</div><h3>5.46 ms / 19.89 ms P95 (Linux)</h3><p>Quiet bare-metal Linux x86_64 recall P95 (<code>23.46 / 35.36 ms</code> in v1.0.0 GA); <b>2.56 ms / 9.83 ms P95</b> on Apple Silicon (<code>88.98 / 246.04 MiB</code> RSS) with zero external server required.</p></div>
+    <div class="feat"><div class="fn">BATMAN MODE (ASI-HARD) CRYPTO OVERHEAD</div><h3>+0.48 ms Ed25519 sign mean</h3><p>Full write-time cryptographic attestation with native Rust <code>attest_sign</code> adds <b>+0.48 ms</b> signing mean (<code>+8.404 ms</code> store P95, <code>+2.779 ms</code> Linux recall P95 / <code>+0.166 ms</code> Apple Silicon) — verifiable provenance without breaking interactive latency.</p></div>
+    <div class="feat"><div class="fn">MODEL-AGNOSTIC · ZERO LOCK-IN</div><h3>14 LLM &amp; embedding backends</h3><p>Runs 100% local at <b>$0</b> by default, or connects natively to <b>Ollama, OpenRouter, OpenAI, Anthropic, Gemini, xAI, Mistral, Groq, Together, Cerebras, Fireworks, LM Studio, vLLM</b>, and custom OpenAI-compatible HTTPS endpoints. Honest A/B note: focused local <code>semantic</code> recall (<code>84.0%</code>) outperformed broad LLM query expansion (<code>76.0%</code>) on a 25-task Morgan A/B.</p></div>
+  </div>
+  <p class="note">Full command lines, SHA-256 checksums, hardware specs, and raw harness code are published in the open-source repo — <a href="https://alphaonedev.github.io/ai-memory-mcp/benchmarks.html" target="_blank" rel="noopener">read the reproducible benchmark report ↗</a> · <a href="https://alphaonedev.github.io/ai-memory-mcp/performance-tuning.html" target="_blank" rel="noopener">operator performance tuning guide ↗</a>.</p>
 </div></section>
 
 <!-- HEALTH MONITORING & SELF-HEALING -->
@@ -482,7 +516,7 @@ section.alt{background:var(--bg2)}
     <div class="col tealed"><div class="lbl">Commercial · AgenticMem LLC</div><h3>AgenticMem commercial support</h3><ul>
       <li><b>Commercial support &amp; counterparty</b> — AgenticMem LLC stands behind regulated enterprise deployments</li>
       <li><b>Certified configurations</b> — the §7 <code>STATUS=LIVE</code> PostgreSQL 19 + AGE + pgvector enterprise-federation stack, verified, not improvised</li>
-      <li><b>Governable, policy-enforced deployments</b> — operator rules, zero-touch CA PKI, and 31 pinned <code>asi-hard</code> controls agents can never bypass</li>
+      <li><b>Governable, policy-enforced deployments</b> — operator rules, zero-touch CA PKI, and 32 pinned <code>asi-hard</code> controls agents can never bypass</li>
       <li><b>Data-local &amp; sovereign capable</b> — run inside your own boundary or air-gapped enclave (NSA CSI MCP-aligned architecture; self-assessed)</li>
       <li><b>Explicit cross-continent federation &amp; DR</b> — default-deny peers, scoped namespaces, and verified bit-identical disaster recovery</li>
       <li><b>AI health monitoring + self-healing</b> — human console + TLS monitoring API (detect → diagnose → remediate → verify, fail-closed)</li>
@@ -520,6 +554,8 @@ section.alt{background:var(--bg2)}
     <p>Every claim on this page is backed by a public artifact — the running campaign, the code, and the methodology.</p>
   </div>
   <div class="res">
+    <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/benchmarks.html" target="_blank" rel="noopener"><span class="rl">Benchmarks</span><span class="rt"><b>Reproducible benchmark suite</b> — 78.00% DolphinBench (600 tasks), 96.4% LongMemEval-S, 17.27 ms PG 19.0 P95</span><span class="arw">↗</span></a>
+    <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/performance-tuning.html" target="_blank" rel="noopener"><span class="rl">Perf tuning</span><span class="rt"><b>Performance tuning guide</b> — PostgreSQL 19.0 GIN, SQLite sizing, offline embeddings, Batman Mode</span><span class="arw">↗</span></a>
     <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/v1.0.0/release-notes.html" target="_blank" rel="noopener"><span class="rl">v1.0.0 GA</span><span class="rt"><b>Release notes &amp; install guide</b> — Cargo, Homebrew, Docker, PyPI, npm, deb/rpm</span><span class="arw">↗</span></a>
     <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/testing/" target="_blank" rel="noopener"><span class="rl">Peer-review kit</span><span class="rt"><b>Test results &amp; 3-continent V&amp;V</b> — 92.46% coverage, 22,578 tests, 1,000-agent cloud proof</span><span class="arw">↗</span></a>
     <a class="rlink" href="https://alphaonedev.github.io/ai-memory-mcp/compliance/nsa-csi-mcp.html" target="_blank" rel="noopener"><span class="rl">NSA CSI MCP</span><span class="rt"><b>MCP security mapping</b> — 9/10 concerns + posture-conditional access control, 7/7 recommendations (self-assessed)</span><span class="arw">↗</span></a>
