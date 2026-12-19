@@ -2,3 +2,11 @@
   Cache-Control: no-store, max-age=0
 /index.html
   Cache-Control: no-store, max-age=0
+/top-25-federal-use-cases
+  Cache-Control: no-store, max-age=0
+/top-25-federal-use-cases.html
+  Cache-Control: no-store, max-age=0
+/top-25-commercial-use-cases
+  Cache-Control: no-store, max-age=0
+/top-25-commercial-use-cases.html
+  Cache-Control: no-store, max-age=0
