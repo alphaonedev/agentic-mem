@@ -10,3 +10,11 @@
   Cache-Control: no-store, max-age=0
 /top-25-commercial-use-cases.html
   Cache-Control: no-store, max-age=0
+/top-federal-use-cases
+  Cache-Control: no-store, max-age=0
+/top-federal-use-cases.html
+  Cache-Control: no-store, max-age=0
+/top-commercial-use-cases
+  Cache-Control: no-store, max-age=0
+/top-commercial-use-cases.html
+  Cache-Control: no-store, max-age=0
